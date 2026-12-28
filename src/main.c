@@ -5,7 +5,7 @@
 static SDL_Window *window = NULL;
 static SDL_Renderer *renderer = NULL;
 
-int main() {
+int main(int argc, char *argv[]) {
     if (!SDL_CreateWindowAndRenderer("XYZDetective", 800, 600, SDL_WINDOW_RESIZABLE, &window, &renderer)) {
         printf("Couldn't create window and renderer: %s", SDL_GetError());
         return 1;
